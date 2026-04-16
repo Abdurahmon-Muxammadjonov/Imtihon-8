@@ -1,0 +1,25 @@
+@media (max-width: 1279px) {
+  .checkout-page__grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .checkout-page__content {
+    padding-top: 24px !important;
+  }
+
+  .checkout-page__sidebar > div,
+  .checkout-page__main > div {
+    padding: 18px !important;
+    border-radius: 20px;
+  }
+
+  .checkout-page__main .md\:grid-cols-2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .checkout-page__main .md\:col-span-2 {
+    grid-column: auto !important;
+  }
+}

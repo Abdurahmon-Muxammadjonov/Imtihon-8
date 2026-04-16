@@ -1,0 +1,49 @@
+@media (max-width: 1023px) {
+  .standout-dishes__header {
+    align-items: flex-start !important;
+  }
+
+  .standout-dishes__header h2 {
+    font-size: 42px !important;
+  }
+
+  .standout-dishes__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .standout-dishes {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .standout-dishes__header h2 {
+    font-size: 30px !important;
+    line-height: 1.2 !important;
+  }
+
+  .standout-dishes__header > div:last-child {
+    gap: 12px !important;
+  }
+
+  .standout-dishes__header button {
+    width: 52px !important;
+    height: 52px !important;
+  }
+
+  .standout-dishes__grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+    margin-top: 28px !important;
+  }
+
+  .standout-dishes__card {
+    padding: 28px 20px 24px !important;
+  }
+
+  .standout-dishes__card img {
+    width: 180px !important;
+    height: 180px !important;
+  }
+}

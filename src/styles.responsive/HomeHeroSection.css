@@ -1,0 +1,20 @@
+.home-hero-section {
+  overflow: hidden;
+}
+
+.home-hero-section__image {
+  min-height: 420px;
+}
+
+@media (max-width: 1023px) {
+  .home-hero-section__image {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-hero-section__image {
+    min-height: 240px;
+    max-height: 320px !important;
+  }
+}

@@ -1,0 +1,34 @@
+.product-section__container {
+  position: relative;
+}
+
+@media (max-width: 1023px) {
+  .product-section__title {
+    font-size: 34px !important;
+  }
+
+  .product-section__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-section {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .product-section__eyebrow {
+    letter-spacing: 0.24em !important;
+  }
+
+  .product-section__title {
+    font-size: 28px !important;
+  }
+
+  .product-section__grid {
+    grid-template-columns: 1fr !important;
+    margin-top: 32px !important;
+    gap: 16px !important;
+  }
+}

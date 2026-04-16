@@ -1,0 +1,20 @@
+@media (max-width: 767px) {
+  .static-page__content {
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+  }
+
+  .static-page__card {
+    padding: 24px 18px !important;
+    border-radius: 22px !important;
+  }
+
+  .static-page__card h1 {
+    font-size: 28px !important;
+  }
+
+  .static-page__card p {
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+  }
+}

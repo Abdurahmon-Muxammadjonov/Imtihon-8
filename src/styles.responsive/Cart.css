@@ -1,0 +1,25 @@
+@media (max-width: 1023px) {
+  .cart-page__popular > div:last-child,
+  .cart-page__popular > div:nth-last-child(1) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .cart-page__table-wrap {
+    padding-top: 24px !important;
+  }
+
+  .cart-page__table-wrap > div > div:not(:first-child) {
+    border-radius: 18px;
+  }
+
+  .cart-page__popular-card {
+    padding: 16px !important;
+  }
+
+  .cart-page__popular > div:last-child,
+  .cart-page__popular > div:nth-last-child(1) {
+    grid-template-columns: 1fr;
+  }
+}

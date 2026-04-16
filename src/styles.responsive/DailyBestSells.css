@@ -1,0 +1,64 @@
+@media (max-width: 1279px) {
+  .daily-best-sells__layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .daily-best-sells__banner {
+    min-height: 280px !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .daily-best-sells__header {
+    align-items: flex-start !important;
+  }
+
+  .daily-best-sells__tabs {
+    gap: 14px !important;
+  }
+
+  .daily-best-sells__products > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .daily-best-sells {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .daily-best-sells__title {
+    font-size: 24px !important;
+  }
+
+  .daily-best-sells__tabs button {
+    font-size: 15px !important;
+  }
+
+  .daily-best-sells__banner {
+    min-height: 220px !important;
+  }
+
+  .daily-best-sells__banner h3 {
+    font-size: 24px !important;
+  }
+
+  .daily-best-sells__products > div {
+    grid-template-columns: 1fr !important;
+  }
+
+  .daily-best-sells__products > button {
+    top: auto !important;
+    bottom: -56px;
+    transform: none !important;
+  }
+
+  .daily-best-sells__products > button:first-of-type {
+    left: calc(50% - 42px) !important;
+  }
+
+  .daily-best-sells__products > button:last-of-type {
+    right: calc(50% - 42px) !important;
+  }
+}

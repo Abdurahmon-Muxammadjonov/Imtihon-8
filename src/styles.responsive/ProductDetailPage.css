@@ -1,0 +1,38 @@
+@media (max-width: 1023px) {
+  .product-detail-page__content {
+    grid-template-columns: 1fr !important;
+  }
+
+  .product-detail-page__hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .product-detail-page__related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-detail-page__content {
+    margin-top: 24px !important;
+  }
+
+  .product-detail-page__hero-card,
+  .product-detail-page__tabs-card,
+  .product-detail-page__sidebar > div {
+    padding: 18px !important;
+    border-radius: 22px !important;
+  }
+
+  .product-detail-page__thumbs {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .product-detail-page__hero-grid h1 {
+    font-size: 26px !important;
+  }
+
+  .product-detail-page__related-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
